@@ -101,7 +101,3 @@ NoticeHub provides a centralized and efficient solution for college announcement
 
 The project demonstrates the practical application of full-stack web development, REST APIs, authentication, and database management.
 
-
-**Frontend:** React.js  
-**Backend:** Node.js and Express.js  
-**Database:** SQLite / MySQL

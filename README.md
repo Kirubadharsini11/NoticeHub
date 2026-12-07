@@ -76,18 +76,7 @@ NoticeHub consists of two user roles:
 8. The system stores the read status in the database.
 9. Expired notices are automatically excluded from the active notice feed.
 
-## 8. Security Considerations
-
-- JWT-based authentication for secure user sessions.
-- Password hashing using bcrypt.js.
-- Role-based access control for Students and Teachers.
-- Protected backend routes to prevent unauthorized operations.
-- Environment variables for sensitive configuration.
-- Database credentials and environment files should not be exposed in public repositories.
-
-For production deployment, use a strong JWT secret and keep all database credentials private.
-
-## 9. Future Enhancements
+## 8. Future Enhancements
 
 - **Department-Based Targeting:** Deliver notices to specific departments, academic years, and semesters.
 - **Email Notifications:** Send email alerts when new notices are published.
@@ -98,7 +87,7 @@ For production deployment, use a strong JWT secret and keep all database credent
 - **Mobile Application:** Develop a mobile application for easier access.
 - **Advanced Search:** Introduce more filtering options for faster notice discovery.
 
-## 10. Conclusion
+## 9. Conclusion
 
 NoticeHub provides a simple, centralized, and efficient solution for managing college announcements. With separate Student and Teacher roles, notice management, priority classification, search and filtering, and read/unread tracking, the system improves communication and makes important announcements more accessible.
 

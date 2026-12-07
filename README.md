@@ -1,102 +1,104 @@
 # 📢 NoticeHub – Smart Digital Notice Board
 
-A Web-Based Notice Management System
+**A Web-Based College Notice Management System**
 
 ## 1. Introduction
 
-**NoticeHub** is a smart digital notice board developed to modernize the traditional college announcement system. It provides a centralized platform where teachers and administrators can publish, manage, and distribute important college announcements digitally.
+**NoticeHub** is a web-based digital notice board designed to modernize the traditional college announcement system. It provides a centralized platform where teachers can publish, manage, and share important college announcements digitally.
 
-Students receive personalized notices based on their department, academic year, and semester. The platform also provides deadline notifications and read/unread tracking to ensure that important announcements are not missed.
+The system provides two separate roles: **Student and Teacher**. Teachers can create, update, and delete notices, while students can view announcements, search and filter notices, and mark them as read.
 
-NoticeHub reduces dependency on physical notice boards and scattered communication channels by providing a simple, accessible, and organized digital announcement system.
+NoticeHub helps improve communication between teachers and students by replacing traditional physical notice boards with an organized and accessible digital platform.
 
 ## 2. Objectives
 
-- To digitize the traditional college notice board.
-- To provide centralized notice management.
-- To deliver personalized announcements to students.
-- To enable teachers and administrators to manage notices.
-- To highlight notices with approaching deadlines.
-- To track student engagement through read/unread status.
+- To digitize the traditional college notice board system.
+- To provide a centralized platform for college announcements.
+- To simplify notice publishing and management for teachers.
+- To provide students with easy access to important announcements.
+- To organize notices based on categories and priority levels.
+- To track whether students have read individual notices.
+- To improve communication between teachers and students.
 
 ## 3. Technologies Used
 
 | Technology | Purpose |
 |---|---|
 | React.js | Frontend development |
+| Vite | Frontend development server and build tool |
 | HTML5 | Web page structure |
 | CSS3 | Styling and responsive design |
 | JavaScript | Client-side functionality |
 | Node.js | Backend runtime environment |
 | Express.js | REST API development |
 | SQLite | Default local database |
-| MySQL | Alternative database support |
+| MySQL | Alternative database configuration |
 | JWT | Authentication and authorization |
 | bcrypt.js | Password hashing |
-| npm | Package management |
 
 ## 4. System Architecture
 
-NoticeHub follows a **three-tier architecture** consisting of the presentation layer, application layer, and database layer.
-
-### Architecture Diagram
+NoticeHub follows a client-server architecture.
 
 <img width="857" height="346" alt="image" src="https://github.com/user-attachments/assets/d62c66e6-b415-4115-803c-cd87fdc441ff" />
 
 ## 5. Key Features
 
-- **Role-Based Access:** Separate access for students, teachers/administrators.
-- **Personalized Notice Feed:** Students receive notices according to their department, year, and semester.
-- **Notice Management:** Teachers and admins can publish, edit, and delete notices.
-- **Targeted Announcements:** Notices can be targeted to specific departments, academic years, and semesters.
-- **Deadline Alerts:** Notices with deadlines within the next seven days are highlighted.
-- **Read/Unread Tracking:** Students can mark notices as read.
-- **Engagement Monitoring:** Administrators can view read and unread reach counts for active notices.
-- **Secure Authentication:** JWT-based authentication and password hashing.
-- **Flexible Database:** Supports SQLite and MySQL.
+- **Two User Roles:** Separate login and access permissions for Students and Teachers.
+- **Teacher Notice Management:** Teachers can create, publish, edit, and delete notices.
+- **Student Notice Feed:** Students can view available college announcements.
+- **Notice Categories:** Notices can be organized according to their category.
+- **Priority Levels:** Notices can be classified as Normal, Important, or Urgent.
+- **Search and Filter:** Students can easily find notices using available search and filtering options.
+- **Expiry Management:** Notices have expiry dates, and expired notices are excluded from the active notice feed.
+- **Read/Unread Tracking:** Students can mark notices as read, and the system stores their reading status.
+- **Secure Authentication:** JWT-based authentication and bcrypt.js password hashing.
+- **Database Management:** Stores user information, notice details, and student read-status records.
 
 ## 6. User Roles
 
+NoticeHub consists of two user roles:
+
 | Role | Permissions |
 |---|---|
-| Student | View personalized notices and mark notices as read |
-| Admin/Teacher |  Publish, edit, and delete notices, Manage notices and monitor read/unread statistics |
+| Student | Register, log in, view active notices, search and filter announcements, and mark notices as read. |
+| Teacher | Log in, create and publish notices, edit existing notices, and delete notices. |
 
 ## 7. Working Process
 
-1. Users register and log in to the NoticeHub platform.
+1. Students and teachers register or log in to the NoticeHub platform.
 2. The system authenticates users and identifies their roles.
-3. Teachers/administrators publish announcements.
-4. Notices are assigned targeting criteria such as department, year, and semester.
-5. Students receive notices matching their academic details.
-6. Upcoming deadlines are highlighted automatically.
-7. Students mark notices as read after viewing them.
-8. Administrators/Teachers monitor notice engagement through read/unread statistics.
-
+3. Teachers access the teacher dashboard to manage announcements.
+4. Teachers create notices by providing a title, description, category, priority, and expiry date.
+5. Published notices become available in the student dashboard.
+6. Students view, search, and filter the available announcements.
+7. After viewing a notice, students can mark it as read.
+8. The system stores the read status in the database.
+9. Expired notices are automatically excluded from the active notice feed.
 
 ## 8. Security Considerations
 
-- JWT-based user authentication.
+- JWT-based authentication for secure user sessions.
 - Password hashing using bcrypt.js.
-- Role-based access control.
-- Restricted administrator registration.
+- Role-based access control for Students and Teachers.
+- Protected backend routes to prevent unauthorized operations.
 - Environment variables for sensitive configuration.
-- Database and environment files should not be exposed in public repositories.
+- Database credentials and environment files should not be exposed in public repositories.
 
-For production deployment, configure a strong JWT secret of at least 32 characters and keep credentials private.
+For production deployment, use a strong JWT secret and keep all database credentials private.
 
 ## 9. Future Enhancements
 
-- Email and push notifications for new announcements.
-- File and document attachments.
-- Mobile application integration.
-- Notice search and filtering.
-- Analytics dashboard for student engagement.
-- Automated reminders for approaching deadlines.
+- **Department-Based Targeting:** Deliver notices to specific departments, academic years, and semesters.
+- **Email Notifications:** Send email alerts when new notices are published.
+- **Push Notifications:** Notify students about important announcements.
+- **Deadline Reminders:** Highlight approaching deadlines and send automated reminders.
+- **File Attachments:** Allow teachers to attach PDFs and other documents to notices.
+- **Advanced Analytics:** Provide insights into student notice engagement and read statistics.
+- **Mobile Application:** Develop a mobile application for easier access.
+- **Advanced Search:** Introduce more filtering options for faster notice discovery.
 
 ## 10. Conclusion
 
-NoticeHub provides a centralized and efficient solution for college announcement management. By combining personalized notice distribution, role-based access, deadline alerts, and read/unread tracking, it improves communication between students, teachers, and administrators.
-
-The project demonstrates the practical application of full-stack web development, REST APIs, authentication, and database management.
+NoticeHub provides a simple, centralized, and efficient solution for managing college announcements. With separate Student and Teacher roles, notice management, priority classification, search and filtering, and read/unread tracking, the system improves communication and makes important announcements more accessible.
 

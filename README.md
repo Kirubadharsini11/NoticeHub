@@ -45,7 +45,7 @@ NoticeHub follows a **three-tier architecture** consisting of the presentation l
 
 ## 5. Key Features
 
-- **Role-Based Access:** Separate access for students, teachers, and administrators.
+- **Role-Based Access:** Separate access for students, teachers/administrators.
 - **Personalized Notice Feed:** Students receive notices according to their department, year, and semester.
 - **Notice Management:** Teachers and admins can publish, edit, and delete notices.
 - **Targeted Announcements:** Notices can be targeted to specific departments, academic years, and semesters.
@@ -60,19 +60,18 @@ NoticeHub follows a **three-tier architecture** consisting of the presentation l
 | Role | Permissions |
 |---|---|
 | Student | View personalized notices and mark notices as read |
-| Teacher | Publish, edit, and delete notices |
-| Admin | Manage notices and monitor read/unread statistics |
+| Admin/Teacher |  Publish, edit, and delete notices, Manage notices and monitor read/unread statistics |
 
 ## 7. Working Process
 
 1. Users register and log in to the NoticeHub platform.
 2. The system authenticates users and identifies their roles.
-3. Teachers and administrators publish announcements.
+3. Teachers/administrators publish announcements.
 4. Notices are assigned targeting criteria such as department, year, and semester.
 5. Students receive notices matching their academic details.
 6. Upcoming deadlines are highlighted automatically.
 7. Students mark notices as read after viewing them.
-8. Administrators monitor notice engagement through read/unread statistics.
+8. Administrators/Teachers monitor notice engagement through read/unread statistics.
 
 
 ## 8. Security Considerations
